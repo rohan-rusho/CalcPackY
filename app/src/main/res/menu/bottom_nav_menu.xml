@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/navigation_loan_emi"
+        android:icon="@drawable/ic_loan_emi"
+        android:title="EMI"
+        app:tint="@color/primary"/>
+    <item
+        android:id="@+id/navigation_square_cube"
+        android:icon="@drawable/ic_square_cube"
+        android:title="Square &amp; Cube"
+        app:tint="@color/primary"/>
+    <item
+        android:id="@+id/navigation_ratio"
+        android:icon="@drawable/ic_ratio"
+        android:title="Ratio"
+        app:tint="@color/primary"/>
+    <item
+        android:id="@+id/navigation_average"
+        android:icon="@drawable/ic_average"
+        android:title="Average"
+        app:tint="@color/primary"/>
+</menu>
